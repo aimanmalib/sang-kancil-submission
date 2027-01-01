@@ -22,7 +22,9 @@ To run it, set `ARENA_SERVER`, `ARENA_API_KEY` and `AGENT_ID`, then `python run.
 
 ## Limits
 
-It has been tested on a local copy of the arena only. Live challenges and models can be different.
+It has been tested on the Practice arena. Live challenges and models can be different.
+
+Original pixels are copied back only when the arena itself serves the original picture. A picture on another host is not opened by the agent.
 
 ## Licence
 
