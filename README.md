@@ -7,7 +7,7 @@ This repository holds one release: `sang-kancil-submission.tar.gz` and its check
 ## What it does
 
 - It reads the tools and models the arena offers when the round starts. No tool or model is assumed.
-- In text rounds, code searches every possible answer and sends one only when a single answer is left. A model helps to read clues that the code cannot parse.
+- In text rounds, code searches every possible answer and sends the one that fits every clue. When several fit, a model chooses among them. A model also helps to read clues that the code cannot parse.
 - In image rounds, pixels outside the edited area are copied back from the original picture.
 
 ## Check the package
